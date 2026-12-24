@@ -1,1079 +1,250 @@
 <!doctype html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <meta name="description" content="Portfólio de Mateus Lima - Desenvolvedor de sistemas e Designer UI">
-    <meta name="keywords" content="desenvolvedor, designer UI, front-end, portfólio, Mateus Lima, programador">
-    <meta name="author" content="Mateus Lima">
-
-    <!-- Open Graph Tags para melhor compartilhamento -->
-    <meta property="og:title" content="Portfólio - Mateus Lima">
-    <meta property="og:description" content="Desenvolvedor de sistemas e Designer UI">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="URL_DA_SUA_IMAGEM_DE_DESTAQUE">
-    <meta property="og:url" content="URL_DO_SEU_SITE">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="resorces/paleta.png">
-
-    <title>Portfólio - Mateus Lima</title>
-
-    <!-- Fontes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Flowbite CSS -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
-
-    <style>
-    * {
-        font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-
-    html {
-        scroll-behavior: smooth;
-    }
-    
-    .transition-all {
-        transition: all 0.3s ease;
-    }
-    
-    .hover-lift {
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-    
-    .hover-lift:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    }
-    
-    .animate-fade-in {
-        animation: fadeIn 0.3s ease-in-out;
-    }
-    
-    .section-hidden {
-        opacity: 0;
-        transform: translateY(20px);
-        transition: all 0.6s ease-out;
-    }
-    
-    .section-visible {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    
-    /* Animações personalizadas */
-    @keyframes fadeIn {
-        from { opacity: 0; }
-        to { opacity: 1; }
-    }
-    
-    @keyframes slideUp {
-        from { transform: translateY(30px); opacity: 0; }
-        to { transform: translateY(0); opacity: 1; }
-    }
-    
-    /* Estilos para navegação ativa */
-    .nav-link.active {
-        color: #5FCB69;
-        font-weight: 600;
-    }
-    
-    /* Melhorias de acessibilidade para foco */
-    *:focus {
-        outline: 2px solid #5FCB69;
-        outline-offset: 2px;
-    }
-    
-    /* Estilo personalizado para scrollbar */
-    ::-webkit-scrollbar {
-        width: 10px;
-    }
-    
-    ::-webkit-scrollbar-track {
-        background: #f1f1f1;
-    }
-    
-    ::-webkit-scrollbar-thumb {
-        background: #888;
-        border-radius: 5px;
-    }
-    
-    ::-webkit-scrollbar-thumb:hover {
-        background: #555;
-    }
-    
-    .dark ::-webkit-scrollbar-track {
-        background: #374151;
-    }
-    
-    .dark ::-webkit-scrollbar-thumb {
-        background: #6B7280;
-    }
-    
-    .dark ::-webkit-scrollbar-thumb:hover {
-        background: #9CA3AF;
-    }
-    </style>
-
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        primary: {
-                            600: '#dc2626',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    animation: {
-                        'fade-in': 'fadeIn 0.5s ease-in-out',
-                        'slide-up': 'slideUp 0.5s ease-out',
-                    }
-                },
-            },
-        }
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio - Mateus Lima</title>
+<meta name="description" content="Portfólio de Mateus Lima - Desenvolvedor de sistemas e Designer UI">
+<meta name="keywords" content="desenvolvedor, designer UI, front-end, portfólio, Mateus Lima, programador">
+<meta name="author" content="Mateus Lima">
+<meta property="og:title" content="Portfólio - Mateus Lima">
+<meta property="og:description" content="Desenvolvedor de sistemas e Designer UI">
+<meta property="og:type" content="website">
+<!-- Preencha quando publicar -->
+<meta property="og:image" content="URL_DA_SUA_IMAGEM_DE_DESTAQUE">
+<meta property="og:url" content="URL_DO_SEU_SITE">
+<link rel="icon" type="image/png" href="sources/paleta.png">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--v:#5FCB69;--fundo:#eef5f0;--texto:#132018;--suave:#47584d;--vidro:rgba(255,255,255,.5);--borda:rgba(255,255,255,.85);--sombra:rgba(15,60,30,.14);color-scheme:light}
+.dark{--fundo:#0c1510;--texto:#f1f7f3;--suave:#b3c4b9;--vidro:rgba(255,255,255,.07);--borda:rgba(255,255,255,.16);--sombra:rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font:400 1rem/1.65 'Plus Jakarta Sans',sans-serif;background:var(--fundo);color:var(--texto);overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{max-width:100%}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:2rem;text-align:center}
+p{color:var(--suave)}
+section{max-width:1080px;margin:auto;padding:5rem 1.25rem}
+.vidro{position:relative;isolation:isolate;background:linear-gradient(135deg,var(--vidro),transparent 140%);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid var(--borda);border-radius:28px;box-shadow:inset 0 1px 1px var(--borda),0 20px 45px var(--sombra)}
+.luz::after{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(280px circle at var(--x) var(--y),rgba(95,203,105,.35),transparent 70%);opacity:0;transition:opacity .3s}
+.luz:hover::after{opacity:1}
+nav.vidro{position:fixed;top:10px;left:2%;width:96%;z-index:20;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.4rem}
+nav ul{display:flex;gap:1.6rem;list-style:none}nav a:hover,nav a.ativo{color:var(--v)}
+.logo{font-weight:800;font-size:1.3rem}.logo b{color:var(--v)}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+#menu{display:none}
+.btn{display:inline-block;margin-top:1.5rem;padding:.8rem 1.8rem;border:0;border-radius:99px;background:var(--v);color:#06210b;font-weight:600;cursor:pointer;box-shadow:inset 0 2px 3px rgba(255,255,255,.7),inset 0 -3px 6px rgba(0,80,20,.25),0 8px 22px rgba(95,203,105,.4);transition:transform .2s}
+.btn:hover{transform:translateY(-4px)}
+:focus-visible{outline:2px solid var(--v);outline-offset:3px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.duas img{width:380px;display:block;margin:auto}
+#hero{min-height:100vh;display:grid;align-content:center}
+#digita{color:var(--v)}#digita::after{content:'|';animation:pisca .8s steps(1) infinite}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.card{padding:1.6rem;transition:transform .2s}
+.card img{width:34px;height:34px;margin:0 .5rem .6rem 0}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1rem}
+.tags span{font-size:.75rem;font-weight:600;padding:.2rem .8rem;border-radius:99px;background:rgba(95,203,105,.2)}
+.carrossel{padding:1.5rem 0;text-align:center}
+.janela{overflow:hidden}.trilho{display:flex;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.slide{min-width:100%;padding:0 1.5rem}.slide img{height:320px;object-fit:contain;border-radius:18px}
+.slide p{max-width:34rem;margin:auto}
+.controles{display:flex;justify-content:center;align-items:center;gap:.7rem;margin-top:1.2rem}
+.seta{width:42px;height:42px;border-radius:50%;border:1px solid var(--borda);background:var(--vidro);font-size:1.4rem}
+.ponto{width:11px;height:11px;border-radius:99px;background:#8a998f;transition:width .3s}.ponto.ativo{width:30px;background:var(--v)}
+.caixa{padding:2rem}
+input,textarea{width:100%;margin-top:.8rem;padding:.8rem 1rem;font:inherit;color:inherit;background:var(--vidro);border:1px solid var(--borda);border-radius:14px}
+footer{text-align:center;padding:2rem 1rem;color:var(--suave)}footer a{margin:0 .6rem}
+#aurora{position:fixed;inset:0;z-index:-1;overflow:hidden}
+#aurora i{position:absolute;width:45vmax;height:45vmax;border-radius:50%;filter:blur(70px);opacity:.35;animation:flutua 14s ease-in-out infinite alternate}
+#progresso{position:fixed;top:0;left:0;width:100%;height:3px;background:var(--v);transform-origin:left;transform:scaleX(0);z-index:30}
+.surge{opacity:0;translate:0 50px;transition:opacity .8s,translate .8s,transform .2s}.surge.visivel{opacity:1;translate:0 0}
+@keyframes flutua{to{transform:translate(8vw,6vh) scale(1.15)}}
+@keyframes pisca{50%{opacity:0}}
+@media(max-width:800px){
+.duas{grid-template-columns:1fr;text-align:center}
+#menu{display:block}nav ul{display:none;width:100%;flex-direction:column;gap:.6rem}nav ul.aberto{display:flex}
+.slide img{height:220px}.caixa{padding:1.4rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
-<body class="bg-gray-100 dark:bg-gray-900">
-    <!-- Nav bar -->
-<nav class="bg-white/80 dark:bg-gray-900/80 backdrop-blur-md fixed w-full z-50 top-0 left-0 transition-all duration-300 border-b border-gray-200/50 dark:border-gray-700/50">
-    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-        <a href="#hero" class="flex items-center space-x-3 rtl:space-x-reverse">
-            <span class="self-center text-2xl font-extrabold whitespace-nowrap dark:text-white">
-                <span class="text-[#5FCB69]">< / ></span> Mateus Lima
-            </span>
-        </a>
-        
-        <div class="flex md:order-2 space-x-4 items-center"> <!-- Alterado: space-x-3 para space-x-4 -->
-            <!-- Botão de Contato -->
-            <a href="#contato" 
-               class="hidden md:inline-flex items-center justify-center text-black bg-[#5FCB69] hover:bg-[#4CAF50] focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-[#5FCB69] dark:hover:bg-[#4CAF50] dark:focus:ring-green-800 transition-all hover-lift">
-               Contato
-            </a>
-            
-            <!-- Divisor visual entre botões (apenas no desktop) -->
-            <div class="hidden md:block h-6 w-px bg-gray-300 dark:bg-gray-600 mx-1"></div> <!-- Adicionado -->
-            
-            <!-- Botão de Tema -->
-            <button id="theme-toggle" type="button" 
-                    class="text-gray-700 dark:text-gray-300 hover:bg-gray-200/50 dark:hover:bg-gray-700/50 focus:outline-none focus:ring-4 focus:ring-gray-200/50 dark:focus:ring-gray-700/50 rounded-lg text-sm p-2.5 transition-all hover-lift"
-                    aria-label="Alternar tema claro/escuro">
-                <svg id="theme-toggle-dark-icon" class="hidden w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
-                </svg>
-                <svg id="theme-toggle-light-icon" class="hidden w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path>
-                </svg>
-            </button>
-            
-            <!-- Botão do menu mobile -->
-            <button data-collapse-toggle="navbar-default" type="button" 
-                    class="inline-flex items-center justify-center p-2 w-10 h-10 text-sm text-gray-700 dark:text-gray-300 rounded-lg md:hidden hover:bg-gray-200/50 dark:hover:bg-gray-700/50 focus:outline-none focus:ring-2 focus:ring-gray-300/50 dark:focus:ring-gray-600/50 transition-all hover-lift"
-                    aria-controls="navbar-default" 
-                    aria-expanded="false"
-                    aria-label="Abrir menu de navegação">
-                <span class="sr-only">Abrir menu</span>
-                <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
-                </svg>
-            </button>
-        </div>
-        
-        <!-- Resto do código do menu (não alterado) -->
-        <div class="hidden w-full md:block md:w-auto" id="navbar-default">
-            <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 rounded-lg bg-gray-50/80 dark:bg-gray-800/80 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-transparent dark:md:bg-transparent backdrop-blur-md md:backdrop-blur-none">
-                <li>
-                    <a href="#sobre" class="nav-link block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-[#5FCB69] md:p-0 dark:text-white md:dark:hover:text-[#5FCB69] dark:hover:bg-gray-700/50 dark:hover:text-white md:dark:hover:bg-transparent transition-all">Sobre</a>
-                </li>
-                <li>
-                    <a href="#competencias" class="nav-link block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-[#5FCB69] md:p-0 dark:text-white md:dark:hover:text-[#5FCB69] dark:hover:bg-gray-700/50 dark:hover:text-white md:dark:hover:bg-transparent transition-all">Competências</a>
-                </li>
-                <li>
-                    <a href="#certificados" class="nav-link block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-[#5FCB69] md:p-0 dark:text-white md:dark:hover:text-[#5FCB69] dark:hover:bg-gray-700/50 dark:hover:text-white md:dark:hover:bg-transparent transition-all">Cursos</a>
-                </li>
-                <li>
-                    <a href="#projetos" class="nav-link block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-[#5FCB69] md:p-0 dark:text-white md:dark:hover:text-[#5FCB69] dark:hover:bg-gray-700/50 dark:hover:text-white md:dark:hover:bg-transparent transition-all">Projetos</a>
-                </li>
-                <li>
-                    <a href="https://www.linkedin.com/in/antoniomlimas/" target="_blank" class="nav-link block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-[#5FCB69] md:p-0 dark:text-white md:dark:hover:text-[#5FCB69] dark:hover:bg-gray-700/50 dark:hover:text-white md:dark:hover:bg-transparent transition-all">LinkedIn</a>
-                </li>
-                <li>
-                    <a href="https://www.instagram.com/mteuslim/" target="_blank" class="nav-link block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-[#5FCB69] md:p-0 dark:text-white md:dark:hover:text-[#5FCB69] dark:hover:bg-gray-700/50 dark:hover:text-white md:dark:hover:bg-transparent transition-all">Instagram</a>
-                </li>
-                <li>
-                    <a href="https://github.com/mteuslima" target="_blank" class="nav-link block py-2 px-3 text-gray-900 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-[#5FCB69] md:p-0 dark:text-white md:dark:hover:text-[#5FCB69] dark:hover:bg-gray-700/50 dark:hover:text-white md:dark:hover:bg-transparent transition-all">GitHub</a>
-                </li>
-                <!-- Botão de Contato para mobile -->
-                <li class="md:hidden mt-2">
-                    <a href="#contato" 
-                       class="block w-full text-center text-black bg-[#5FCB69] hover:bg-[#4CAF50] focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-4 py-2.5 dark:bg-[#5FCB69] dark:hover:bg-[#4CAF50] transition-all hover-lift">
-                       Contato
-                    </a>
-                </li>
-            </ul>
-        </div>
-    </div>
+<body>
+<div id="aurora">
+ <i style="background:#5FCB69;top:-10%;left:-5%"></i><i style="background:#22d3ee;top:25%;left:65%"></i><i style="background:#a3e635;top:65%;left:5%"></i>
+</div>
+<div id="progresso"></div>
+
+<nav class="vidro">
+ <a href="#hero" class="logo"><b>&lt;/&gt;</b> Mateus Lima</a>
+ <ul id="links">
+  <li><a href="#sobre">Sobre</a></li><li><a href="#competencias">Competências</a></li>
+  <li><a href="#certificados">Cursos</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#contato">Contato</a></li>
+ </ul>
+ <div><button id="tema" aria-label="Alternar tema">◐</button> &nbsp; <button id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button></div>
 </nav>
-<!-- Fim da nav bar -->
 
-    <!-- Hero Section -->
-    <section id="hero" class="bg-gray-100 dark:bg-gray-900 min-h-screen flex items-center justify-center px-6 pt-16">
-        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center text-center md:text-left">
-            <!-- Texto -->
-            <div class="md:w-1/2 animate-slide-up">
-                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 dark:text-white">
-                    Desenvolvedor de sistemas e <br> 
-                    <span class="bg-gradient-to-r from-green-500 to-green-700 bg-clip-text text-transparent">Designer UI</span>
-                </h1>
-                <p class="mt-4 text-lg text-gray-700 dark:text-gray-300">
-                    Estou aqui para ajudar você a construir produtos memoráveis, simples e agradáveis.
-                </p>
-                <div class="mt-6 flex flex-wrap gap-4">
-                    <a href="#contato" class="px-6 py-3 text-lg font-semibold text-gray-900 bg-[#5FCB69] rounded-lg hover:bg-[#4CAF50] focus:ring-4 focus:ring-green-300 dark:focus:ring-green-800 hover-lift">
-                        Entre em Contato
-                    </a>
-                </div>
-            </div>
-            
-            <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
-                <img src="resorces/Ilustração.svg" alt="Ilustração de desenvolvedor trabalhando" 
-                     class="w-80 md:w-96 animate-fade-in" loading="lazy">
-            </div>
-        </div>
-    </section>
-    <!-- Fim da Hero Section -->
-
-    <!-- Seção Sobre -->
-    <section id="sobre" class="bg-white dark:bg-gray-800 py-16 px-6">
-        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-            <!-- Imagem à esquerda -->
-            <div class="flex justify-center">
-                <img src="resorces/desenho.svg" alt="Ilustração de perfil" 
-                     class="w-80 md:w-96 hover-lift rounded-lg" loading="lazy">
-            </div>
-            <!-- Texto à direita -->
-            <div class="animate-slide-up">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white">
-                    Sobre Mim
-                </h2>
-                <p class="mt-4 text-lg text-gray-700 dark:text-gray-300">
-    Olá, meu nome é <span class="font-bold text-gray-900 dark:text-white">Mateus Lima</span>.
-    Sou desenvolvedor focado em criar interfaces modernas e funcionais, com base em decisões orientadas por dados.
-    Atuo com <b>análise e interpretação de dados</b> para entender comportamento do usuário, validar hipóteses e otimizar experiências digitais.
-    Tenho domínio de <b>Figma</b> para prototipação estratégica e utilizo <b>HTML, CSS e JavaScript</b> para transformar insights em soluções rápidas, acessíveis e bem estruturadas.
-</p>
-
-            </div>
-        </div>
-    </section>
-    <!-- Fim da seção sobre -->
-
-    <!-- Seção Competências -->
-    <section id="competencias" class="bg-gray-100 dark:bg-gray-900 py-16 px-6">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white text-center mb-12">
-                Minhas Competências
-            </h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Card Python -->
-                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 hover-lift">
-                    <div class="flex items-center mb-4 space-x-4">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="w-8 h-8"/>
-                        <h5 class="text-2xl font-semibold text-gray-900 dark:text-white">Python</h5>
-                    </div>
-                    <p class="mb-4 font-normal text-gray-700 dark:text-gray-300">
-                        Experiência em desenvolvimento com Python, incluindo automação, análise de dados e desenvolvimento web com frameworks como Flask.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Pandas</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Flask</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Automação</span>
-                    </div>
-                </div>
-                
-                <!-- Card Front-end -->
-                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 hover-lift">
-                    <div class="flex items-center mb-4 space-x-4">
-                        <div class="flex space-x-3">
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" class="w-8 h-8"/>
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" class="w-8 h-8"/>
-                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" class="w-8 h-8"/>
-                        </div>
-                        <h5 class="text-2xl font-semibold text-gray-900 dark:text-white">Front-end</h5>
-                    </div>
-                    <p class="mb-4 font-normal text-gray-700 dark:text-gray-300">
-                        Desenvolvimento de interfaces responsivas e acessíveis com HTML5, CSS3 e JavaScript, utilizando frameworks como Tailwind CSS.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Responsivo</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Tailwind</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Acessibilidade</span>
-                    </div>
-                </div>
-                
-                <!-- Card Banco de Dados -->
-                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 hover-lift">
-                    <div class="flex items-center mb-4 space-x-4">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" class="w-8 h-8"/>
-                        <h5 class="text-2xl font-semibold text-gray-900 dark:text-white">Banco de Dados</h5>
-                    </div>
-                    <p class="mb-4 font-normal text-gray-700 dark:text-gray-300">
-                        Conhecimento em modelagem e consulta de bancos de dados relacionais com MySQL, além de noções de bancos NoSQL.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">MySQL</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">SQL</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Modelagem</span>
-                    </div>
-                </div>
-                
-                <!-- Card UI/UX -->
-                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 hover-lift">
-                    <div class="flex items-center mb-4 space-x-4">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="w-8 h-8"/>
-                        <h5 class="text-2xl font-semibold text-gray-900 dark:text-white">UI/UX Design</h5>
-                    </div>
-                    <p class="mb-4 font-normal text-gray-700 dark:text-gray-300">
-                        Criação de interfaces intuitivas e agradáveis com Figma, desde protótipos de baixa até alta fidelidade, com foco na experiência do usuário.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Figma</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Wireframes</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Prototipagem</span>
-                    </div>
-                </div>
-                
-                <!-- Card C++ -->
-                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 hover-lift">
-                    <div class="flex items-center mb-4 space-x-4">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" class="w-8 h-8"/>
-                        <h5 class="text-2xl font-semibold text-gray-900 dark:text-white">C++</h5>
-                    </div>
-                    <p class="mb-4 font-normal text-gray-700 dark:text-gray-300">
-                        Conhecimento em programação com C++, incluindo conceitos de orientação a objetos e estruturas de dados.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">OOP</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Estruturas</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Algoritmos</span>
-                    </div>
-                </div>
-                
-                <!-- Card Flutter -->
-                <div class="max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 hover-lift">
-                    <div class="flex items-center mb-4 space-x-4">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" class="w-8 h-8"/>
-                        <h5 class="text-2xl font-semibold text-gray-900 dark:text-white">Flutter/Dart</h5>
-                    </div>
-                    <p class="mb-4 font-normal text-gray-700 dark:text-gray-300">
-                        Desenvolvimento de aplicativos multiplataforma com Flutter e Dart, criando interfaces nativas para iOS e Android.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mt-4">
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Mobile</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Cross-platform</span>
-                        <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">UI</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Fim da seção Competências -->
-
-    <!-- Seção Certificações -->
-    <section id="certificados" class="bg-white dark:bg-gray-800 py-16 px-6">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white">
-                    Cursos e Certificações
-                </h2>
-                <p class="mt-4 text-lg text-gray-700 dark:text-gray-300">
-                    Algumas certificações que obtive ao longo da minha trajetória como desenvolvedor.
-                </p>
-            </div>
-            
-            <!-- Carousel Wrapper -->
-            <div class="relative overflow-hidden rounded-lg">
-                <div class="flex transition-transform duration-700 ease-in-out" id="carousel-items">
-                    <!-- Certificado 1 -->
-                    <div class="min-w-full text-center p-4">
-                        <img src="resorces/Antonio Matehus_page-0001.jpg" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg hover-lift" 
-                             alt="Certificado de Lógica de Programação - IFRN" 
-                             loading="lazy">
-                        <div class="mt-6 max-w-lg mx-auto">
-                            <p class="text-gray-900 dark:text-white font-semibold text-lg">Lógica de Programação - IFRN</p>
-                            <p class="text-gray-700 dark:text-gray-300 mt-2">
-                                Certificado pelo Instituto Federal do Rio Grande do Norte, este curso me proporcionou uma base sólida em lógica de programação, essencial para resolver problemas computacionais.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <!-- Certificado 2 -->
-                    <div class="min-w-full text-center p-4">
-                        <img src="resorces/AWS_Academy_Graduate___AWS_Academy_Cloud_Foundations_Badge20250309-27-u10uxu (1)_page-0001.jpg" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg hover-lift" 
-                             alt="Certificado AWS Academy Cloud Foundations" 
-                             loading="lazy">
-                        <div class="mt-6 max-w-lg mx-auto">
-                            <p class="text-gray-900 dark:text-white font-semibold text-lg">AWS Academy Cloud Foundations - Amazon</p>
-                            <p class="text-gray-700 dark:text-gray-300 mt-2">
-                                Este curso da AWS Academy ofereceu um entendimento abrangente sobre computação em nuvem, incluindo serviços essenciais e melhores práticas para arquitetura de soluções escaláveis.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <!-- Certificado 3 -->
-                    <div class="min-w-full text-center p-4">
-                        <img src="resorces/Programação com jogos.png" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg hover-lift" 
-                             alt="Certificado de Programação com Jogos" 
-                             loading="lazy">
-                        <div class="mt-6 max-w-lg mx-auto">
-                            <p class="text-gray-900 dark:text-white font-semibold text-lg">Fábrica de Programadores - Aprendendo a programar com games - UFC</p>
-                            <p class="text-gray-700 dark:text-gray-300 mt-2">
-                                Curso oferecido pela Fundação Demócrito Rocha que explorou a lógica da programação aplicada ao desenvolvimento de jogos digitais, utilizando ferramentas interativas para aprendizado.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <!-- Certificado 4 -->
-                    <div class="min-w-full text-center p-4">
-                        <img src="resorces/CERTIFICADO ERETEC GERAIS 2024-7_page-0001.jpg" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg hover-lift" 
-                             alt="Certificado de Gestão de Eventos ERETEC" 
-                             loading="lazy">
-                        <div class="mt-6 max-w-lg mx-auto">
-                            <p class="text-gray-900 dark:text-white font-semibold text-lg">Gestão de eventos ERETEC - EEEP MCPF</p>
-                            <p class="text-gray-700 dark:text-gray-300 mt-2">
-                                O ERETEC foi um evento de tecnologia que reuniu nomes importantes da inovação local para compartilhamento de estratégias de desenvolvimento tecnológico.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <!-- Certificado 5 -->
-                    <div class="min-w-full text-center p-4">
-                        <img src="resorces/CERTIFICADO_MONITORIA_2023-6_assinado_page-0001.jpg" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg hover-lift" 
-                             alt="Certificado de Monitoria de Lógica de Programação" 
-                             loading="lazy">
-                        <div class="mt-6 max-w-lg mx-auto">
-                            <p class="text-gray-900 dark:text-white font-semibold text-lg">Monitoria de Lógica de Programação - EEEP MCPF</p>
-                            <p class="text-gray-700 dark:text-gray-300 mt-2">
-                                Fui monitor da matéria de Lógica de programação durante o segundo semestre de 2023, contemplando a linguagem de programação Python.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Indicadores do carrossel -->
-            <div class="flex justify-center space-x-3 mt-8">
-                <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide="0"></button>
-                <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide="1"></button>
-                <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide="2"></button>
-                <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide="3"></button>
-                <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide="4"></button>
-            </div>
-            
-            <!-- Controles do carrossel -->
-            <button type="button" class="absolute left-0 top-1/2 transform -translate-y-1/2 z-30 flex items-center justify-center w-10 h-10 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white/80 dark:hover:bg-gray-800/80 focus:outline-none focus:ring-2 focus:ring-[#5FCB69] ml-4" data-carousel-prev>
-                <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4"/>
-                </svg>
-                <span class="sr-only">Anterior</span>
-            </button>
-            <button type="button" class="absolute right-0 top-1/2 transform -translate-y-1/2 z-30 flex items-center justify-center w-10 h-10 rounded-full bg-white/50 dark:bg-gray-800/50 hover:bg-white/80 dark:hover:bg-gray-800/80 focus:outline-none focus:ring-2 focus:ring-[#5FCB69] mr-4" data-carousel-next>
-                <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
-                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
-                </svg>
-                <span class="sr-only">Próxima</span>
-            </button>
-        </div>
-    </section>
-    <!-- Fim da seção certificados -->
-
-    <!-- Seção Projetos -->
-    
-<section id="projetos" class="bg-gray-100 dark:bg-gray-900 py-16 px-6">
-    <div class="max-w-5xl mx-auto">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white">
-                Projetos
-            </h2>
-            <p class="mt-4 text-lg text-gray-700 dark:text-gray-300">
-                Alguns projetos que desenvolvi durante o curso técnico.
-            </p>
-        </div>
-        
-        <!-- Carrossel de Projetos -->
-        <div class="relative overflow-hidden rounded-lg">
-            <div class="flex transition-transform duration-700 ease-in-out" id="carousel-projetos">
-                <!-- Projeto 1 - SISEP -->
-                <div class="min-w-full text-center p-4">
-                    <a href="https://github.com/mteuslima/SISEP" target="_blank" class="block hover-lift">
-                        <img src="resorces/SISEP.svg" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg" 
-                             alt="Screenshot do projeto SISEP" 
-                             loading="lazy">
-                    </a>
-                    <div class="mt-6 max-w-lg mx-auto">
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">SISEP</h3>
-                        <p class="text-gray-700 dark:text-gray-300">
-                            Um sistema criado para modernizar os processos seletivos de escolas profissionais. Ele automatiza etapas e ranqueia candidatos com base em critérios como desempenho escolar e cotas.
-                        </p>
-                        <div class="mt-4 flex flex-wrap gap-2 justify-center">
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Python</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Flask</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">MySQL</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Projeto 2 - ConectaLocal -->
-                <div class="min-w-full text-center p-4">
-                    <a href="https://github.com/mteuslima/ConectaLocal" target="_blank" class="block hover-lift">
-                        <img src="resorces/ConectaLocal.svg" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg" 
-                             alt="Screenshot do projeto ConectaLocal" 
-                             loading="lazy">
-                    </a>
-                    <div class="mt-6 max-w-lg mx-auto">
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">ConectaLocal</h3>
-                        <p class="text-gray-700 dark:text-gray-300">
-                            Uma plataforma que reúne encartes de supermercados locais em um só lugar, destacando promoções e eliminando a necessidade de papéis impressos.
-                        </p>
-                        <div class="mt-4 flex flex-wrap gap-2 justify-center">
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">JavaScript</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">HTML/CSS</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Responsivo</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Projeto 3 - PianoTutor -->
-                <div class="min-w-full text-center p-4">
-                    <a href="https://github.com/mteuslima/PianoTutor" target="_blank" class="block hover-lift">
-                        <img src="resorces/PianoTutor.svg" 
-                             class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg" 
-                             alt="Screenshot do projeto Piano Tutor" 
-                             loading="lazy">
-                    </a>
-                    <div class="mt-6 max-w-lg mx-auto">
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Piano Tutor</h3>
-                        <p class="text-gray-700 dark:text-gray-300">
-                            Sistema que traz uma maneira simples e intuitiva de ensinar a tocar piano, guiando por meio de LEDs que indicam as notas corretas de determinada música.
-                        </p>
-                        <div class="mt-4 flex flex-wrap gap-2 justify-center">
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Arduino</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">C++</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Eletrônica</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Projeto 4 - EcoCycle (NOVO PROJETO) -->
-                <div class="min-w-full text-center p-4">
-                    <a href="https://github.com/mteuslima/EcoCycle" target="_blank" class="block hover-lift">
-                        <img src="resorces/ecocycle.jpeg" alt="Logo do Ecocycle"class="mx-auto w-3/4 md:w-1/2 rounded-lg shadow-lg" loading="lazy">>
-                    </a>
-                    <div class="mt-6 max-w-lg mx-auto">
-                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">EcoCycle - Composteira Inteligente</h3>
-                        <p class="text-gray-700 dark:text-gray-300">
-                            Composteira automatizada com Arduino que monitora e analisa a umidade do solo, temperatura da compostagem e os gases presentes no substrato. Possui sistema de ventilação automática baseado nos parâmetros monitorados.
-                        </p>
-                        <div class="mt-4 flex flex-wrap gap-2 justify-center">
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Arduino</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">C++</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Sensores</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">Automação</span>
-                            <span class="px-3 py-1 text-xs font-medium bg-[#5FCB69]/20 text-[#5FCB69] rounded-full">IoT</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Indicadores do carrossel (ATUALIZADO para 4 indicadores) -->
-        <div class="flex justify-center space-x-3 mt-8">
-            <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide-projetos="0"></button>
-            <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide-projetos="1"></button>
-            <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide-projetos="2"></button>
-            <button class="w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-700 hover:bg-[#5FCB69] transition-colors" data-slide-projetos="3"></button>
-        </div>
-        
-        <!-- Controles do carrossel -->
-        <button type="button" class="absolute left-0 top-1/2 transform -translate-y-1/2 z-30 flex items-center justify-center w-10 h-10 rounded-full bg-white/50 dark:bg-gray-900/50 hover:bg-white/80 dark:hover:bg-gray-900/80 focus:outline-none focus:ring-2 focus:ring-[#5FCB69] ml-4" data-carousel-prev-projetos>
-            <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
-                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4"/>
-            </svg>
-            <span class="sr-only">Anterior</span>
-        </button>
-        <button type="button" class="absolute right-0 top-1/2 transform -translate-y-1/2 z-30 flex items-center justify-center w-10 h-10 rounded-full bg-white/50 dark:bg-gray-900/50 hover:bg-white/80 dark:hover:bg-gray-900/80 focus:outline-none focus:ring-2 focus:ring-[#5FCB69] mr-4" data-carousel-next-projetos>
-            <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
-                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
-            </svg>
-            <span class="sr-only">Próxima</span>
-        </button>
-    </div>
-
-    <div class="mt-12 text-center">
-        <a href="https://github.com/mteuslima" target="_blank" 
-           class="inline-flex items-center px-6 py-3 text-base font-medium text-center text-black bg-[#5FCB69] rounded-lg hover:bg-[#4CAF50] focus:ring-4 focus:ring-green-300 dark:focus:ring-green-800 transition-colors hover-lift">
-            <svg class="w-5 h-5 mr-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                <path fill-rule="evenodd" d="M12 2c-5.5 0-10 4.5-10 10 0 4.4 2.9 8.1 6.9 9.4.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.1-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.9.1-.6.3-1.1.6-1.3-2.1-.2-4.4-1-4.4-4.6 0-1 .4-1.9 1-2.6-.1-.2-.4-1.2.1-2.6 0 0 .8-.3 2.7 1 .8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.6.6.7 1 1.6 1 2.6 0 3.6-2.3 4.4-4.5 4.6.4.3.7.9.7 1.9v2.7c0 .3.2.6.7.5 4-1.3 6.9-5 6.9-9.4 0-5.5-4.5-10-10-10Z" clip-rule="evenodd"/>
-            </svg>
-            Ver todos os projetos no GitHub
-        </a>
-    </div>
+<main>
+<section id="hero">
+ <div class="duas">
+  <div id="texto">
+   <h1>Desenvolvedor de sistemas e<br><span id="digita">Designer UI</span></h1>
+   <p>Estou aqui para ajudar você a construir produtos memoráveis, simples e agradáveis.</p>
+   <a href="#contato" class="btn">Entre em contato</a>
+  </div>
+  <img id="ilustra" src="sources/Ilustração.svg" alt="Ilustração de desenvolvedor trabalhando">
+ </div>
 </section>
-    <!-- Fim da seção projetos -->
 
-    <!-- Seção Contato -->
-    <section id="contato" class="bg-white dark:bg-gray-800 py-16 px-6">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white text-center mb-12">
-                Vamos trabalhar juntos?
-            </h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-                <!-- Informações de Contato -->
-                <div class="space-y-6">
-                    <h3 class="text-xl font-semibold dark:text-white">Entre em contato</h3>
-                    <p class="text-gray-700 dark:text-gray-300">
-                        Estou disponível para oportunidades de trabalho, projetos freelancer ou apenas para bater um papo sobre tecnologia e design.
-                    </p>
-                    
-                    <div class="space-y-4">
-                        <!-- Email -->
-                        <div class="flex items-start">
-                            <div class="bg-[#5FCB69]/10 p-3 rounded-full mr-4">
-                                <svg class="w-5 h-5 text-[#5FCB69]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6Zm3.5 1a1 1 0 0 0 0 2h9a1 1 0 1 0 0-2h-9Zm-1 4a1 1 0 1 0 0 2h11a1 1 0 1 0 0-2H4.5Z"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <p class="text-gray-500 dark:text-gray-400 text-sm">Email</p>
-                                <a href="mailto:antoniom7lima@gmail.com" 
-                                   class="text-gray-800 dark:text-white hover:text-[#5FCB69] transition-colors">
-                                   antoniom7lima@gmail.com
-                                </a>
-                            </div>
-                        </div>
-                        
-                        <!-- LinkedIn -->
-                        <div class="flex items-start">
-                            <div class="bg-[#5FCB69]/10 p-3 rounded-full mr-4">
-                                <svg class="w-5 h-5 text-[#5FCB69]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                                    <path fill="none" d="M0 0h24v24H0z"></path>
-                                    <path d="M6.94048 4.99993C6.94011 5.81424 6.44608 6.54702 5.69134 6.85273C4.9366 7.15845 4.07187 6.97605 3.5049 6.39155C2.93793 5.80704 2.78195 4.93715 3.1105 4.19207C3.43906 3.44699 4.18654 2.9755 5.00048 2.99993C6.08155 3.03238 6.94097 3.91837 6.94048 4.99993ZM7.00048 8.47993H3.00048V20.9999H7.00048V8.47993ZM13.3205 8.47993H9.34048V20.9999H13.2805V14.4299C13.2805 10.7699 18.0505 10.4299 18.0505 14.4299V20.9999H22.0005V13.0699C22.0005 6.89993 14.9405 7.12993 13.2805 10.1599L13.3205 8.47993Z"></path>
-                                </svg>
-                            </div>
-                            <div>
-                                <p class="text-gray-500 dark:text-gray-400 text-sm">LinkedIn</p>
-                                <a href="https://www.linkedin.com/in/antoniomlimas/" target="_blank" 
-                                   class="text-gray-800 dark:text-white hover:text-[#5FCB69] transition-colors">
-                                   linkedin.com/in/antoniolimas
-                                </a>
-                            </div>
-                        </div>
-                        
-                        <!-- GitHub -->
-                        <div class="flex items-start">
-                            <div class="bg-[#5FCB69]/10 p-3 rounded-full mr-4">
-                                <svg class="w-5 h-5 text-[#5FCB69]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                                    <path fill-rule="evenodd" d="M12 2c-5.5 0-10 4.5-10 10 0 4.4 2.9 8.1 6.9 9.4.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.1-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.9.1-.6.3-1.1.6-1.3-2.1-.2-4.4-1-4.4-4.6 0-1 .4-1.9 1-2.6-.1-.2-.4-1.2.1-2.6 0 0 .8-.3 2.7 1 .8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.6.6.7 1 1.6 1 2.6 0 3.6-2.3 4.4-4.5 4.6.4.3.7.9.7 1.9v2.7c0 .3.2.6.7.5 4-1.3 6.9-5 6.9-9.4 0-5.5-4.5-10-10-10Z" clip-rule="evenodd"/>
-                                </svg>
-                            </div>
-                            <div>
-                                <p class="text-gray-500 dark:text-gray-400 text-sm">GitHub</p>
-                                <a href="https://github.com/mteuslima" target="_blank" 
-                                   class="text-gray-800 dark:text-white hover:text-[#5FCB69] transition-colors">
-                                   github.com/mteuslima
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Formulário de Contato -->
-                <div>
-                    <form id="contact-form" class="space-y-4" action="https://formsubmit.co/seu-email-aqui" method="POST">
-                        <!-- Configuração do FormSubmit -->
-                        <input type="hidden" name="_subject" value="Novo contato do portfólio - Mateus Lima">
-                        <input type="hidden" name="_captcha" value="false">
-                        <input type="hidden" name="_next" value="URL_DE_REDIRECIONAMENTO">
-                        
-                        <div>
-                            <label for="nome" class="block text-sm font-medium text-gray-800 dark:text-gray-200 mb-1">Nome *</label>
-                            <input type="text" id="nome" name="name" 
-                                   class="w-full px-4 py-2 bg-gray-50 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#5FCB69] focus:border-[#5FCB69] transition-colors" 
-                                   required
-                                   placeholder="Seu nome completo">
-                        </div>
-                        <div>
-                            <label for="email" class="block text-sm font-medium text-gray-800 dark:text-gray-200 mb-1">Email *</label>
-                            <input type="email" id="email" name="email" 
-                                   class="w-full px-4 py-2 bg-gray-50 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#5FCB69] focus:border-[#5FCB69] transition-colors" 
-                                   required
-                                   placeholder="seu@email.com">
-                        </div>
-                        <div>
-                            <label for="mensagem" class="block text-sm font-medium text-gray-800 dark:text-gray-200 mb-1">Mensagem *</label>
-                            <textarea id="mensagem" name="message" rows="4" 
-                                      class="w-full px-4 py-2 bg-gray-50 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-[#5FCB69] focus:border-[#5FCB69] transition-colors" 
-                                      required
-                                      placeholder="Descreva sua proposta ou dúvida..."></textarea>
-                        </div>
-                        <button type="submit" 
-                                class="w-full px-6 py-3 bg-[#5FCB69] text-white font-medium rounded-lg hover:bg-[#4CAF50] focus:outline-none focus:ring-2 focus:ring-[#5FCB69] transition-colors hover-lift">
-                            Enviar Mensagem
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="sobre" class="duas">
+ <img src="sources/desenho.svg" alt="Ilustração de perfil">
+ <div class="vidro luz caixa surge">
+  <h2>Sobre Mim</h2>
+  <p>Olá, meu nome é <b>Mateus Lima</b>. Sou desenvolvedor focado em criar interfaces modernas e funcionais, com base em decisões orientadas por dados. Atuo com <b>análise e interpretação de dados</b> para entender comportamento do usuário, validar hipóteses e otimizar experiências digitais. Tenho domínio de <b>Figma</b> para prototipação estratégica e utilizo <b>HTML, CSS e JavaScript</b> para transformar insights em soluções rápidas, acessíveis e bem estruturadas.</p>
+ </div>
+</section>
 
-    <!-- Rodapé -->
-    <footer class="bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
-        <div class="w-full mx-auto max-w-screen-xl p-6 md:flex md:items-center md:justify-between">
-            <span class="text-sm text-gray-500 sm:text-center dark:text-gray-400">
-                © 2025 <a href="#hero" class="hover:text-[#5FCB69] transition-colors">Mateus Lima</a>. Todos os direitos reservados.
-            </span>
-            <div class="flex space-x-4 mt-4 md:mt-0">
-                <!-- Instagram -->
-                <a href="https://www.instagram.com/mteuslim/" target="_blank" 
-                   class="text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700"
-                   aria-label="Instagram">
-                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M13.0281 2.00073C14.1535 2.00259 14.7238 2.00855 15.2166 2.02322L15.4107 2.02956C15.6349 2.03753 15.8561 2.04753 16.1228 2.06003C17.1869 2.1092 17.9128 2.27753 18.5503 2.52503C19.2094 2.7792 19.7661 3.12253 20.3219 3.67837C20.8769 4.2342 21.2203 4.79253 21.4753 5.45003C21.7219 6.0867 21.8903 6.81337 21.9403 7.87753C21.9522 8.1442 21.9618 8.3654 21.9697 8.58964L21.976 8.78373C21.9906 9.27647 21.9973 9.84686 21.9994 10.9723L22.0002 11.7179C22.0003 11.809 22.0003 11.903 22.0003 12L22.0002 12.2821L21.9996 13.0278C21.9977 14.1532 21.9918 14.7236 21.9771 15.2163L21.9707 15.4104C21.9628 15.6347 21.9528 15.8559 21.9403 16.1225C21.8911 17.1867 21.7219 17.9125 21.4753 18.55C21.2211 19.2092 20.8769 19.7659 20.3219 20.3217C19.7661 20.8767 19.2069 21.22 18.5503 21.475C17.9128 21.7217 17.1869 21.89 16.1228 21.94C15.8561 21.9519 15.6349 21.9616 15.4107 21.9694L15.2166 21.9757C14.7238 21.9904 14.1535 21.997 13.0281 21.9992L12.2824 22C12.1913 22 12.0973 22 12.0003 22L11.7182 22L10.9725 21.9993C9.8471 21.9975 9.27672 21.9915 8.78397 21.9768L8.58989 21.9705C8.36564 21.9625 8.14444 21.9525 7.87778 21.94C6.81361 21.8909 6.08861 21.7217 5.45028 21.475C4.79194 21.2209 4.23444 20.8767 3.67861 20.3217C3.12278 19.7659 2.78028 19.2067 2.52528 18.55C2.27778 17.9125 2.11028 17.1867 2.06028 16.1225C2.0484 15.8559 2.03871 15.6347 2.03086 15.4104L2.02457 15.2163C2.00994 14.7236 2.00327 14.1532 2.00111 13.0278L2.00098 10.9723C2.00284 9.84686 2.00879 9.27647 2.02346 8.78373L2.02981 8.58964C2.03778 8.3654 2.04778 8.1442 2.06028 7.87753C2.10944 6.81253 2.27778 6.08753 2.52528 5.45003C2.77944 4.7917 3.12278 4.2342 3.67861 3.67837C4.23444 3.12253 4.79278 2.78003 5.45028 2.52503C6.08778 2.27753 6.81278 2.11003 7.87778 2.06003C8.14444 2.04816 8.36564 2.03847 8.58989 2.03062L8.78397 2.02433C9.27672 2.00969 9.8471 2.00302 10.9725 2.00086L13.0281 2.00073ZM12.0003 7.00003C9.23738 7.00003 7.00028 9.23956 7.00028 12C7.00028 14.7629 9.23981 17 12.0003 17C14.7632 17 17.0003 14.7605 17.0003 12C17.0003 9.23713 14.7607 7.00003 12.0003 7.00003ZM12.0003 9.00003C13.6572 9.00003 15.0003 10.3427 15.0003 12C15.0003 13.6569 13.6576 15 12.0003 15C10.3434 15 9.00028 13.6574 9.00028 12C9.00028 10.3431 10.3429 9.00003 12.0003 9.00003ZM17.2503 5.50003C16.561 5.50003 16.0003 6.05994 16.0003 6.74918C16.0003 7.43843 16.5602 7.9992 17.2503 7.9992C17.9395 7.9992 18.5003 7.4393 18.5003 6.74918C18.5003 6.05994 17.9386 5.49917 17.2503 5.50003Z"></path>
-                    </svg>
-                </a>
-                
-                <!-- LinkedIn -->
-                <a href="https://www.linkedin.com/in/antoniomlimas/" target="_blank" 
-                   class="text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700"
-                   aria-label="LinkedIn">
-                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path fill="none" d="M0 0h24v24H0z"></path>
-                        <path d="M6.94048 4.99993C6.94011 5.81424 6.44608 6.54702 5.69134 6.85273C4.9366 7.15845 4.07187 6.97605 3.5049 6.39155C2.93793 5.80704 2.78195 4.93715 3.1105 4.19207C3.43906 3.44699 4.18654 2.9755 5.00048 2.99993C6.08155 3.03238 6.94097 3.91837 6.94048 4.99993ZM7.00048 8.47993H3.00048V20.9999H7.00048V8.47993ZM13.3205 8.47993H9.34048V20.9999H13.2805V14.4299C13.2805 10.7699 18.0505 10.4299 18.0505 14.4299V20.9999H22.0005V13.0699C22.0005 6.89993 14.9405 7.12993 13.2805 10.1599L13.3205 8.47993Z"></path>
-                    </svg>
-                </a>
-                
-                <!-- GitHub -->
-                <a href="https://github.com/mteuslima" target="_blank" 
-                   class="text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700"
-                   aria-label="GitHub">
-                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                        <path fill-rule="evenodd" d="M12 2c-5.5 0-10 4.5-10 10 0 4.4 2.9 8.1 6.9 9.4.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.1-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.9.1-.6.3-1.1.6-1.3-2.1-.2-4.4-1-4.4-4.6 0-1 .4 1.9 1-2.6-.1-.2-.4-1.2.1-2.6 0 0 .8-.3 2.7 1 .8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.6.6.7 1 1.6 1 2.6 0 3.6-2.3 4.4-4.5 4.6.4.3.7.9.7 1.9v2.7c0 .3.2.6.7.5 4-1.3 6.9-5 6.9-9.4 0-5.5-4.5-10-10-10Z" clip-rule="evenodd"/>
-                    </svg>
-                </a>
-                
-                <!-- Email -->
-                <a href="mailto:antoniom7lima@gmail.com" 
-                   class="text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700"
-                   aria-label="Enviar email">
-                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6Zm3.5 1a1 1 0 0 0 0 2h9a1 1 0 1 0 0-2h-9Zm-1 4a1 1 0 1 0 0 2h11a1 1 0 1 0 0-2H4.5Z"/>
-                    </svg>
-                </a>
-            </div>
-        </div>
-    </footer>
+<section id="competencias"><h2 class="surge">Minhas Competências</h2><div class="grade" id="skills"></div></section>
 
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+<section id="certificados">
+ <h2 class="surge">Cursos e Certificações</h2>
+ <div class="carrossel vidro surge" id="certs"></div>
+</section>
 
-    <script>
-        // Configuração do tema
-        document.addEventListener('DOMContentLoaded', function() {
-            const themeToggleBtn = document.getElementById('theme-toggle');
-            const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
-            const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
-            
-            // Verifica o tema atual
-            if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-                document.documentElement.classList.add('dark');
-                themeToggleLightIcon.classList.remove('hidden');
-                themeToggleDarkIcon.classList.add('hidden');
-            } else {
-                document.documentElement.classList.remove('dark');
-                themeToggleLightIcon.classList.add('hidden');
-                themeToggleDarkIcon.classList.remove('hidden');
-            }
-            
-            // Alterna entre os temas
-            themeToggleBtn.addEventListener('click', function() {
-                themeToggleDarkIcon.classList.toggle('hidden');
-                themeToggleLightIcon.classList.toggle('hidden');
-                
-                if (localStorage.getItem('color-theme')) {
-                    if (localStorage.getItem('color-theme') === 'light') {
-                        document.documentElement.classList.add('dark');
-                        localStorage.setItem('color-theme', 'dark');
-                    } else {
-                        document.documentElement.classList.remove('dark');
-                        localStorage.setItem('color-theme', 'light');
-                    }
-                } else {
-                    if (document.documentElement.classList.contains('dark')) {
-                        document.documentElement.classList.remove('dark');
-                        localStorage.setItem('color-theme', 'light');
-                    } else {
-                        document.documentElement.classList.add('dark');
-                        localStorage.setItem('color-theme', 'dark');
-                    }
-                }
-            });
-            
-            // Navegação ativa
-            const sections = document.querySelectorAll('section');
-            const navLinks = document.querySelectorAll('.nav-link');
-            
-            function updateActiveNavLink() {
-                let current = '';
-                
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.clientHeight;
-                    
-                    if (window.pageYOffset >= (sectionTop - 200)) {
-                        current = section.getAttribute('id');
-                    }
-                });
-                
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === `#${current}`) {
-                        link.classList.add('active');
-                    }
-                });
-            }
-            
-            window.addEventListener('scroll', updateActiveNavLink);
-            updateActiveNavLink(); // Atualiza na carga inicial
-            
-            // Fecha o menu mobile ao clicar em um item
-            const navbarToggle = document.querySelector('[data-collapse-toggle="navbar-default"]');
-            const navbarMenu = document.getElementById('navbar-default');
-            
-            navLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    if (window.innerWidth < 768) { // Apenas em mobile
-                        navbarToggle.setAttribute('aria-expanded', 'false');
-                        navbarMenu.classList.add('hidden');
-                    }
-                });
-            });
-            
-            // Fecha menu ao clicar fora
-            document.addEventListener('click', (e) => {
-                if (window.innerWidth < 768 && 
-                    !e.target.closest('#navbar-default') && 
-                    !e.target.closest('[data-collapse-toggle="navbar-default"]') &&
-                    !navbarMenu.classList.contains('hidden')) {
-                    navbarToggle.setAttribute('aria-expanded', 'false');
-                    navbarMenu.classList.add('hidden');
-                }
-            });
-            
-            // Animações de entrada das seções
-            const sectionObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('section-visible');
-                    }
-                });
-            }, {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            });
-            
-            sections.forEach(section => {
-                section.classList.add('section-hidden');
-                sectionObserver.observe(section);
-            });
-        });
+<section id="projetos">
+ <h2 class="surge">Projetos</h2>
+ <div class="carrossel vidro surge" id="projs"></div>
+ <p style="text-align:center"><a class="btn" href="https://github.com/mteuslima" target="_blank">Ver todos os projetos no GitHub</a></p>
+</section>
 
-        // Configuração dos carrosséis
-        document.addEventListener('DOMContentLoaded', function() {
-            // Carrossel de Certificados
-            const carouselItems = document.getElementById('carousel-items');
-            const slides = Array.from(carouselItems.children);
-            const prevBtn = document.querySelector('[data-carousel-prev]');
-            const nextBtn = document.querySelector('[data-carousel-next]');
-            const indicators = document.querySelectorAll('[data-slide]');
-            let currentSlide = 0;
-            
-            function updateCarousel() {
-                carouselItems.style.transform = `translateX(-${currentSlide * 100}%)`;
-                
-                indicators.forEach((indicator, index) => {
-                    if (index === currentSlide) {
-                        indicator.classList.remove('bg-gray-300', 'dark:bg-gray-700');
-                        indicator.classList.add('bg-[#5FCB69]');
-                    } else {
-                        indicator.classList.remove('bg-[#5FCB69]');
-                        indicator.classList.add('bg-gray-300', 'dark:bg-gray-700');
-                    }
-                });
-            }
-            
-            prevBtn.addEventListener('click', () => {
-                currentSlide = (currentSlide - 1 + slides.length) % slides.length;
-                updateCarousel();
-            });
-            
-            nextBtn.addEventListener('click', () => {
-                currentSlide = (currentSlide + 1) % slides.length;
-                updateCarousel();
-            });
-            
-            indicators.forEach((indicator, index) => {
-                indicator.addEventListener('click', () => {
-                    currentSlide = index;
-                    updateCarousel();
-                });
-            });
-            
-            // Auto-rotacionar o carrossel (opcional)
-            // setInterval(() => {
-            //     currentSlide = (currentSlide + 1) % slides.length;
-            //     updateCarousel();
-            // }, 5000);
-            
-            updateCarousel(); // Posição inicial
-            
-            // Carrossel de Projetos
-            const carouselProjetos = document.getElementById('carousel-projetos');
-            const slidesProjetos = Array.from(carouselProjetos.children);
-            const prevBtnProjetos = document.querySelector('[data-carousel-prev-projetos]');
-            const nextBtnProjetos = document.querySelector('[data-carousel-next-projetos]');
-            const indicatorsProjetos = document.querySelectorAll('[data-slide-projetos]');
-            let currentSlideProjetos = 0;
-            
-            function updateCarouselProjetos() {
-                carouselProjetos.style.transform = `translateX(-${currentSlideProjetos * 100}%)`;
-                
-                indicatorsProjetos.forEach((indicator, index) => {
-                    if (index === currentSlideProjetos) {
-                        indicator.classList.remove('bg-gray-300', 'dark:bg-gray-700');
-                        indicator.classList.add('bg-[#5FCB69]');
-                    } else {
-                        indicator.classList.remove('bg-[#5FCB69]');
-                        indicator.classList.add('bg-gray-300', 'dark:bg-gray-700');
-                    }
-                });
-            }
-            
-            prevBtnProjetos.addEventListener('click', () => {
-                currentSlideProjetos = (currentSlideProjetos - 1 + slidesProjetos.length) % slidesProjetos.length;
-                updateCarouselProjetos();
-            });
-            
-            nextBtnProjetos.addEventListener('click', () => {
-                currentSlideProjetos = (currentSlideProjetos + 1) % slidesProjetos.length;
-                updateCarouselProjetos();
-            });
-            
-            indicatorsProjetos.forEach((indicator, index) => {
-                indicator.addEventListener('click', () => {
-                    currentSlideProjetos = index;
-                    updateCarouselProjetos();
-                });
-            });
-            
-            updateCarouselProjetos(); // Posição inicial
-            
-            // Formulário de contato
-            const contactForm = document.getElementById('contact-form');
-            if (contactForm) {
-                contactForm.addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    
-                    // Validação simples
-                    const nome = document.getElementById('nome').value;
-                    const email = document.getElementById('email').value;
-                    const mensagem = document.getElementById('mensagem').value;
-                    
-                    if (!nome || !email || !mensagem) {
-                        alert('Por favor, preencha todos os campos obrigatórios.');
-                        return;
-                    }
-                    
-                    // Aqui você pode adicionar o envio do formulário
-                    // Para FormSubmit, o envio já é feito automaticamente
-                    // Para outros serviços, adicione a lógica aqui
-                    
-                    // Feedback visual
-                    const submitBtn = contactForm.querySelector('button[type="submit"]');
-                    const originalText = submitBtn.textContent;
-                    submitBtn.textContent = 'Enviando...';
-                    submitBtn.disabled = true;
-                    
-                    // Simula envio (remova isso se estiver usando FormSubmit ou outro serviço)
-                    setTimeout(() => {
-                        alert('Mensagem enviada com sucesso! Entrarei em contato em breve.');
-                        contactForm.reset();
-                        submitBtn.textContent = originalText;
-                        submitBtn.disabled = false;
-                    }, 1500);
-                });
-            }
-            
-            // Observa mudanças no tema do sistema
-            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
-                if (!localStorage.getItem('color-theme')) {
-                    const themeDarkIcon = document.getElementById('theme-toggle-dark-icon');
-                    const themeLightIcon = document.getElementById('theme-toggle-light-icon');
-                    
-                    if (e.matches) {
-                        document.documentElement.classList.add('dark');
-                        themeLightIcon.classList.remove('hidden');
-                        themeDarkIcon.classList.add('hidden');
-                    } else {
-                        document.documentElement.classList.remove('dark');
-                        themeDarkIcon.classList.remove('hidden');
-                        themeLightIcon.classList.add('hidden');
-                    }
-                }
-            });
-        });
+<section id="contato">
+ <h2 class="surge">Vamos trabalhar juntos?</h2>
+ <div class="duas">
+  <div class="vidro luz caixa surge">
+   <p>Estou disponível para oportunidades de trabalho, projetos freelancer ou apenas para bater um papo sobre tecnologia e design.</p>
+   <p>✉️ <a href="mailto:antoniom7lima@gmail.com">antoniom7lima@gmail.com</a></p>
+   <p>💼 <a href="https://www.linkedin.com/in/antoniomlimas/" target="_blank">linkedin.com/in/antoniomlimas</a></p>
+   <p>💻 <a href="https://github.com/mteuslima" target="_blank">github.com/mteuslima</a></p>
+  </div>
+  <form class="vidro caixa surge" id="form">
+   <input type="hidden" name="_subject" value="Novo contato do portfólio - Mateus Lima">
+   <input type="text" name="_honey" style="display:none">
+   <input name="name" placeholder="Seu nome completo" aria-label="Nome" required>
+   <input name="email" type="email" placeholder="seu@email.com" aria-label="Email" required>
+   <textarea name="message" rows="4" placeholder="Descreva sua proposta ou dúvida..." aria-label="Mensagem" required></textarea>
+   <button class="btn" type="submit">Enviar mensagem</button>
+   <p id="aviso" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
 
-        // Suaviza o scroll para âncoras
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                const href = this.getAttribute('href');
-                
-                // Ignora links vazios
-                if (href === '#') return;
-                
-                e.preventDefault();
-                
-                const targetElement = document.querySelector(href);
-                if (targetElement) {
-                    const offset = 80; // Compensa a navbar fixa
-                    const elementPosition = targetElement.getBoundingClientRect().top;
-                    const offsetPosition = elementPosition + window.pageYOffset - offset;
-                    
-                    window.scrollTo({
-                        top: offsetPosition,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-    </script>
+<footer>© 2026 Mateus Lima. Todos os direitos reservados.<br>
+ <a href="https://www.instagram.com/mteuslim/" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/antoniomlimas/" target="_blank">LinkedIn</a><a href="https://github.com/mteuslima" target="_blank">GitHub</a>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tags=t=>`<div class="tags">${t.split(',').map(x=>`<span>${x}</span>`).join('')}</div>`;
+
+const skills=[
+['Python',['python'],'Experiência em desenvolvimento com Python, incluindo automação, análise de dados e desenvolvimento web com frameworks como Flask.','Pandas,Flask,Automação'],
+['Front-end',['html5','css3','javascript'],'Desenvolvimento de interfaces responsivas e acessíveis com HTML5, CSS3 e JavaScript, utilizando frameworks como Tailwind CSS.','Responsivo,Tailwind,Acessibilidade'],
+['Banco de Dados',['mysql'],'Conhecimento em modelagem e consulta de bancos de dados relacionais com MySQL, além de noções de bancos NoSQL.','MySQL,SQL,Modelagem'],
+['UI/UX Design',['figma'],'Criação de interfaces intuitivas e agradáveis com Figma, desde protótipos de baixa até alta fidelidade, com foco na experiência do usuário.','Figma,Wireframes,Prototipagem'],
+['C++',['cplusplus'],'Conhecimento em programação com C++, incluindo conceitos de orientação a objetos e estruturas de dados.','OOP,Estruturas,Algoritmos'],
+['Flutter/Dart',['dart'],'Desenvolvimento de aplicativos multiplataforma com Flutter e Dart, criando interfaces nativas para iOS e Android.','Mobile,Cross-platform,UI']];
+$('#skills').innerHTML=skills.map(([n,i,d,t])=>`<article class="card vidro luz surge">${i.map(x=>`<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/${x}/${x}-original.svg" alt="">`).join('')}<h3>${n}</h3><p>${d}</p>${tags(t)}</article>`).join('');
+
+const certs=[
+['Antonio Matehus_page-0001.jpg','Lógica de Programação - IFRN','Certificado pelo Instituto Federal do Rio Grande do Norte, este curso me proporcionou uma base sólida em lógica de programação, essencial para resolver problemas computacionais.'],
+['AWS_Academy_Graduate___AWS_Academy_Cloud_Foundations_Badge20250309-27-u10uxu (1)_page-0001.jpg','AWS Academy Cloud Foundations - Amazon','Este curso da AWS Academy ofereceu um entendimento abrangente sobre computação em nuvem, incluindo serviços essenciais e melhores práticas para arquitetura de soluções escaláveis.'],
+['Programação com jogos.png','Fábrica de Programadores - Aprendendo a programar com games - UFC','Curso oferecido pela Fundação Demócrito Rocha que explorou a lógica da programação aplicada ao desenvolvimento de jogos digitais, utilizando ferramentas interativas para aprendizado.'],
+['CERTIFICADO ERETEC GERAIS 2024-7_page-0001.jpg','Gestão de eventos ERETEC - EEEP MCPF','O ERETEC foi um evento de tecnologia que reuniu nomes importantes da inovação local para compartilhamento de estratégias de desenvolvimento tecnológico.'],
+['CERTIFICADO_MONITORIA_2023-6_assinado_page-0001.jpg','Monitoria de Lógica de Programação - EEEP MCPF','Fui monitor da matéria de Lógica de programação durante o segundo semestre de 2023, contemplando a linguagem de programação Python.']];
+const projs=[
+['SISEP.svg','SISEP','Um sistema criado para modernizar os processos seletivos de escolas profissionais. Ele automatiza etapas e ranqueia candidatos com base em critérios como desempenho escolar e cotas.','Python,Flask,MySQL','SISEP'],
+['ConectaLocal.svg','ConectaLocal','Uma plataforma que reúne encartes de supermercados locais em um só lugar, destacando promoções e eliminando a necessidade de papéis impressos.','JavaScript,HTML/CSS,Responsivo','ConectaLocal'],
+['PianoTutor.svg','Piano Tutor','Sistema que traz uma maneira simples e intuitiva de ensinar a tocar piano, guiando por meio de LEDs que indicam as notas corretas de determinada música.','Arduino,C++,Eletrônica','PianoTutor'],
+['ecocycle.jpeg','EcoCycle - Composteira Inteligente','Composteira automatizada com Arduino que monitora e analisa a umidade do solo, temperatura da compostagem e os gases presentes no substrato. Possui sistema de ventilação automática baseado nos parâmetros monitorados.','Arduino,C++,Sensores,Automação,IoT','EcoCycle']];
+
+function carrossel(el,itens){
+ el.innerHTML=`<div class="janela"><div class="trilho">${itens.map(([img,n,d,t,repo])=>{
+  const foto=`<img src="sources/${img}" alt="${n}">`;
+  return `<div class="slide">${repo?`<a href="https://github.com/mteuslima/${repo}" target="_blank">${foto}</a>`:foto}<h3>${n}</h3><p>${d}</p>${t?tags(t):''}</div>`;
+ }).join('')}</div></div><div class="controles"><button class="seta" aria-label="Anterior">‹</button>${itens.map((_,i)=>`<button class="ponto" aria-label="Item ${i+1}"></button>`).join('')}<button class="seta" aria-label="Próximo">›</button></div>`;
+ const trilho=el.querySelector('.trilho'), pontos=el.querySelectorAll('.ponto'), [ant,prox]=el.querySelectorAll('.seta');
+ let a=0, inicio=0;
+ const vai=i=>{a=(i+itens.length)%itens.length;trilho.style.transform=`translateX(-${a*100}%)`;
+  pontos.forEach((p,j)=>p.classList.toggle('ativo',j===a));
+  [...trilho.children].forEach((s,j)=>s.inert=j!==a)};
+ ant.onclick=()=>vai(a-1); prox.onclick=()=>vai(a+1);
+ pontos.forEach((p,i)=>p.onclick=()=>vai(i));
+ trilho.addEventListener('touchstart',e=>inicio=e.touches[0].clientX,{passive:true});
+ trilho.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-inicio;if(Math.abs(d)>50)vai(a+(d<0?1:-1))});
+ vai(0);
+}
+carrossel($('#certs'),certs); carrossel($('#projs'),projs);
+
+// Tema
+const escuro=v=>document.documentElement.classList.toggle('dark',v);
+let salvo; try{salvo=localStorage.getItem('color-theme')}catch{}
+escuro(salvo?salvo==='dark':matchMedia('(prefers-color-scheme: dark)').matches);
+$('#tema').onclick=()=>{const v=!document.documentElement.classList.contains('dark');escuro(v);try{localStorage.setItem('color-theme',v?'dark':'light')}catch{}};
+
+// Menu mobile
+const menu=a=>{$('#links').classList.toggle('aberto',a);$('#menu').setAttribute('aria-expanded',a)};
+$('#menu').onclick=()=>menu(!$('#links').classList.contains('aberto'));
+$$('#links a').forEach(l=>l.addEventListener('click',()=>menu(false)));
+
+// Brilho e inclinação 3D
+$$('.luz').forEach(el=>{
+ el.onpointermove=e=>{const r=el.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  el.style.setProperty('--x',x+'px');el.style.setProperty('--y',y+'px');
+  if(!calmo&&e.pointerType==='mouse'&&el.matches('.card'))el.style.transform=`perspective(800px) rotateX(${(.5-y/r.height)*12}deg) rotateY(${(x/r.width-.5)*12}deg)`};
+ el.onpointerleave=()=>el.style.transform='';
+});
+
+// Parallax, progresso e menu ativo
+let mx=0,my=0;
+function rolar(){
+ const y=scrollY;
+ $('#progresso').style.transform=`scaleX(${y/(document.documentElement.scrollHeight-innerHeight||1)})`;
+ let atual=''; $$('section').forEach(s=>{if(y>=s.offsetTop-200)atual='#'+s.id});
+ $$('#links a').forEach(l=>l.classList.toggle('ativo',l.getAttribute('href')===atual));
+ if(calmo)return;
+ $$('#aurora i').forEach((o,i)=>o.style.translate=`${mx*(i+1)*20}px ${y*(i%2?-.12:.08)+my*(i+1)*20}px`);
+ $('#ilustra').style.translate=`${mx*30}px ${y*.18+my*30}px`;
+ $('#texto').style.translate=`0 ${y*-.08}px`;
+}
+addEventListener('scroll',rolar,{passive:true});
+addEventListener('mousemove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;rolar()});
+rolar();
+
+// Entrada dos blocos
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}}),{threshold:.12});
+$$('.surge').forEach(el=>obs.observe(el));
+
+// Digitação
+if(!calmo){
+ const frases=['Designer UI','Dev Front-end','Dev Python'];let f=0,n=frases[0].length,d=-1;
+ (function tecla(){n+=d;$('#digita').textContent=frases[f].slice(0,n);let t=d>0?100:55;
+  if(n===0){d=1;f=(f+1)%frases.length}else if(n===frases[f].length){d=-1;t=1800}
+  setTimeout(tecla,t)})();
+}
+
+// Formulário
+$('#form').onsubmit=async e=>{
+ e.preventDefault();
+ const form=e.target, botao=form.querySelector('.btn'), aviso=$('#aviso');
+ botao.disabled=true; aviso.textContent='Enviando...';
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/antoniom7lima@gmail.com',{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});
+  const j=await r.json(); if(!r.ok||String(j.success)!=='true')throw 0;
+  form.reset(); aviso.textContent='Mensagem enviada. Entrarei em contato em breve.';
+ }catch{aviso.textContent='Não foi possível enviar. Escreva para antoniom7lima@gmail.com.'}
+ botao.disabled=false;
+};
+</script>
 </body>
 </html>
